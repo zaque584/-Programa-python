@@ -1,0 +1,27 @@
+# Estudiante Juan David Zaque Muñoz
+# Grupo 213022_1186 
+#Programa Ingeniería de sistemas
+#Centro CCAV San José del Guaviare
+
+def Clasificar_compromiso(duracion, clics):
+    if duracion > 180 and clics > 8:
+        return "Alto"
+    elif duracion < 60 or clics < 3:
+        return "Bajo"
+    else:
+        return "Medio"
+
+def main ():
+    sesiones = [
+        [1, 195, 10],
+        [2, 180, 8],
+        [3, 120, 5],
+        [4, 59, 3],
+        [5, 30, 1]
+    ] 
+
+    for id, Duracion, Clics in sesiones:
+        compromiso = Clasificar_compromiso(Duracion, Clics)
+        print(f"Sesión {id}: Compromiso = {compromiso}")
+
+main()
